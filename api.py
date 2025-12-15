@@ -1,4 +1,4 @@
-from negocio import obtener_users_api,obtener_posts_api,crear_user_api,modificar_user_api,eliminar_user_api
+from negocios import obtener_users_api, obtener_posts_api, crear_user_api, modificar_user_api, eliminar_user_api
 
 # obtener_users_api('https://jsonplaceholder.typicode.com/users')
 # obtener_posts_api('https://jsonplaceholder.typicode.com/posts')

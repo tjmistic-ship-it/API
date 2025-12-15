@@ -6,7 +6,7 @@ from datos import insertar_objeto, obtener_listado_objetos
 def listado_geolocalizaciones_db():
     tabla_geolocalizaciones = PrettyTable()
     tabla_geolocalizaciones.field_names = [
-        'NÂ°', 'Latitud', 'Longitud']
+        'N°', 'Latitud', 'Longitud']
     listado_geolocalizaciones = obtener_listado_objetos(Geo)
 
     if listado_geolocalizaciones:
@@ -25,4 +25,4 @@ def crear_geolocalizacion_db(latitud, longitud):
         id_geo = insertar_objeto(geo)
         return id_geo
     except Exception as error:
-        print(f'Error al guardar la geolocalizaciÃ³n: {error}')
+        print(f'Error al guardar la geolocalización: {error}')

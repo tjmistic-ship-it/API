@@ -21,6 +21,6 @@ def crear_compania_db(nombre, slogan, negocio):
             id_compania = insertar_objeto(compania)
             return id_compania
         except Exception as error:
-            print(f'Error al guardar la geolocalizaciÃ³n: {error}')
+            print(f'Error al guardar la geolocalización: {error}')
     else:
-        print('CompaÃ±Ã­a ya existe, no serÃ¡ agregada.')
+        print('Compañía ya existe, no será agregada.')

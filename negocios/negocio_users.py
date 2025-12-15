@@ -3,7 +3,7 @@ from prettytable import PrettyTable
 
 from modelos import User
 from datos import insertar_objeto, obtener_user_name
-from negocio import crear_geolocalizacion_db,crear_direccion_db,crear_compania_db
+from negocios import crear_geolocalizacion_db, crear_direccion_db, crear_compania_db
 
 
 def obtener_users_api(url):

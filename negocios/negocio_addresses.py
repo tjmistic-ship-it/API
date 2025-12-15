@@ -14,4 +14,4 @@ def crear_direccion_db(calle, departamento, ciudad, codigo_postal, geolocalizaci
         id_direccion = insertar_objeto(direccion)
         return id_direccion
     except Exception as error:
-        print(f'Error al guardar la direcciÃ³n: {error}')
+        print(f'Error al guardar la dirección: {error}')
